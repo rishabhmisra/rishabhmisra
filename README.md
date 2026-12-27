@@ -14,7 +14,7 @@
 ---
 
 ### AI Systems at Scale (Newsletter & Free 3-Page Reference Pack PDF)
-Biweekly first-principles deep-dives on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference. New subscribers receive the **3-Page Production AI Architect Reference Pack (PDF)** automatically:
+First-principles deep-dives on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference. New subscribers receive the **3-Page Production AI Architect Reference Pack (PDF)** automatically:
 * **Subscribe free:** [aisystemsatscale.substack.com](https://aisystemsatscale.substack.com/?utm_source=github&utm_medium=profile)
 * **Selected Deep-Dives:**
   * [Why Your Team Built the Wrong Recommender: Encode-and-Generate & Semantic IDs](https://rishabhmisra.github.io/wrong-recommender-encode-generate/)
