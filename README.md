@@ -2,7 +2,7 @@
 
 **Principal ML Architect at Atlassian (Search & Rovo AI)** · ex-Twitter (`10M+ QPS`), Attentive, Amazon · Co-author of [*Sculpting Data for ML*](https://amzn.to/3x83HNG) · Founder of [Afterdays](https://rishabhmisra.github.io/collaborate/?ref=github-profile)
 
-[Website](https://rishabhmisra.github.io/?utm_source=github&utm_medium=profile) · [AI Systems at Scale (Substack)](https://byafterdays.substack.com/?utm_source=github&utm_medium=profile) · [Google Scholar (`1,300+` citations)](https://scholar.google.com/citations?user=nURar74AAAAJ) · [Kaggle (`204K+` downloads)](https://www.kaggle.com/rmisra/datasets) · [Hugging Face](https://huggingface.co/rishabhmisra) · [LinkedIn](https://www.linkedin.com/in/rishabhmisra33/) · [X](https://x.com/rishabh_misra_)
+[Website](https://rishabhmisra.github.io/?utm_source=github&utm_medium=profile) · [Sculpting Intelligence by Afterdays (Substack)](https://byafterdays.substack.com/?utm_source=github&utm_medium=profile) · [Google Scholar (`1,300+` citations)](https://scholar.google.com/citations?user=nURar74AAAAJ) · [Kaggle (`204K+` downloads)](https://www.kaggle.com/rmisra/datasets) · [Hugging Face](https://huggingface.co/rishabhmisra) · [LinkedIn](https://www.linkedin.com/in/rishabhmisra33/) · [X](https://x.com/rishabh_misra_)
 
 ---
 
@@ -13,7 +13,7 @@
 
 ---
 
-### AI Systems at Scale (Newsletter & Free 3-Page Reference Pack PDF)
+### Sculpting Intelligence by Afterdays (Newsletter & Free 3-Page Reference Pack PDF)
 First-principles deep-dives on AI modeling, foundation models, generative recommenders, evaluation rigor, and production LLM inference. New subscribers receive the **3-Page Production AI Architect Reference Pack (PDF)** automatically:
 * **Subscribe free:** [byafterdays.substack.com](https://byafterdays.substack.com/?utm_source=github&utm_medium=profile)
 * **Selected Deep-Dives:**
